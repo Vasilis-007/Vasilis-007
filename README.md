@@ -2,7 +2,7 @@
 
 # Hi, I'm Vasilis 👋
 
-I am a student at Univerity of West Attica styding Informatic and Computer Enginnering · Interested in understading or building some ideas where they can change the world.
+I am a student at Univerity of West Attica studying Informatic and Computer Enginnering · Interested in understading or building some ideas where they can change the world.
 
 </div>
 
