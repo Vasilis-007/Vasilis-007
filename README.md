@@ -18,8 +18,6 @@ I am a student at Univerity of West Attica (class of 2031) styding Informatic an
 
 ## Tech Stack
 
-| Category | | Tools |
-| :-- | :-- |
 | **Languages** | HTML/CSS, JavaScript, C, Python |
 | **Libraries / Frameworks** | raylib |
 | **Developer Tools** | Git, GitHub, VS Code, Visual Studio, Ubuntu, Linux |
